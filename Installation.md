@@ -18,4 +18,4 @@ path). If you don’t move all the configuration folders/files, then, on startup
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
 
 ## Multiple panels
-Multiple panels are allowed without any special requisite. Note all panels will use by default the same country database (unless set to not do so). Why? Having a panel in Library mode (to show library statistics) and another one in Standard mode (to follow playback).
+Multiple panels are allowed without any special requisite. Note all panels will use by default the same country database (unless set to not do so). Usage: A panel may be set in Library mode (to show library statistics) and another one in Standard mode (to follow playback).
