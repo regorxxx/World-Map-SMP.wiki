@@ -1,5 +1,5 @@
 # Scripts files and dependencies
-**Spider Monkey Panel 1.5.2 or higher is required**. Only stable releases are supported.
+**Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
 
 Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’world_map.js’ into a SMP panel within foobar.
 
