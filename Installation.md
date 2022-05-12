@@ -14,10 +14,5 @@ path). If you don’t move all the configuration folders/files, then, on startup
 * Some native folders and files which must be moved include: index-data, js_data, component-updates, configuration, crash_reports, user-components, foo_spider-monkey_panel, library, playlists, theme.fth, LargeFieldsConfig.txt, version.txt
 * Some extra folders from other components which must be moved include (non extensive list): autobackup, dvda_metabase, foo_httpcontrol data, foo_youtube, images, lastfm, python, sacd_metabase, vst-presets, yttm, minibar.db, playlist-tree-0.pts, playlist-tree-1.pts
 
-Additionally, some fonts are required on the system. They can installed by double clicking
-on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
-
-* Font Awesome: found at ’.\ resources\fontawesome-webfont.ttf’
-
 ## Portable installations tip
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
