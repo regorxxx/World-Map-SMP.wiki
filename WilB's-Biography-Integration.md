@@ -11,7 +11,7 @@ World Map panel can be set to automatically save the locale tags to the files or
 # 1.1.X (multiple versions)
 [1.1.X](https://hydrogenaud.io/index.php?topic=112913.msg977224#msg977224) version require file editing done via script. There is a menu option to install the mod (it looks for the original file, edits the relevant lines and creates a backup). Is done step by step and can be reverted back (see below).
 
-# 1.2.0 and up
+# 1.2.0+ (future versions too)
 [1.2.0+](https://hydrogenaud.io/index.php?topic=112913.msg1001097#msg1001097) version works automatically without requiring any actions. Procedure is the same for both cases, just use the menu to check current installation and follow the steps shown on popups.
 
 ![wm2](https://user-images.githubusercontent.com/83307074/168106268-e620be8a-8852-464a-9d2d-814dd2e929f9.gif)
