@@ -1,31 +1,75 @@
-# As package (recommended)
-**Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
+# Script host
+First thing required is a component which will host the script files (in JS language) provided by this repository; this component adds new UI panels which may be added to any layout to load such scripts. In resume, these are the following steps:
+1. Download and install a compatible script [host component](./Installation#spider-monkey-panel-smp--jsplitter).
+2. Add a script host panel to your [UI layout](./Installation#smp--jsplitter-ui-layout-and-panel-configuration).
+3. Download and install the script files (as [package](./Installation#as-package-recommended) or [file](./Installation#as-script-file-not-recommended)). 
+## Spider Monkey Panel (SMP) / JSplitter installation
+**[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
-Download the package zip file at the releases page, and import the file 'as is' using the package manager at the Spider Monkey Panel Configuration window. If any popup is shown, take your time reading them. They must be closed before closing the Spider Monkey related windows. Then, after managing all popups, close all Spider Monkey Panel windows by clicking 'ok'. Not following this exact order may lead to crashes.
+For SMP, It's recommended to download this [mod version](https://github.com/regorxxx/foobar2000-assets/raw/main/Spider%20Monkey%20Panel/foo_spider_monkey_panel-v1.6.1-mod.fb2k-component) which includes some improvements (see [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Spider%20Monkey%20Panel)). This same version is available on every new release of my scripts (so there is no need to redownload or reinstall it, and you can totally ignore it if using JSplitter).
+
+Add the component to your foofar2000 installation at the Preferences\Components section. Then click install and load the component file.
+
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/5406892f-4927-4eee-a466-a42622a79dce)
+
+## SMP / JSplitter UI layout and panel configuration
+An SMP or JSplitter panel must be added to the current layout anywhere on the UI. There are some minor differences between the Default UI (DUI) and Columns UI (CUI), but in both cases the layout can be edited using the menu ’View\Layout\Live editing’:
+
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/c0e63f70-547a-4d34-9bcb-6f936afa39bc)
+
+Multiple SMP or JSplitter panels can be added to a layout (being totally independent entities), therefore multiple script panels may be added. 
+
+After a panel has been added to the current UI, it must be configured to load the main script file (**different for every script/package**), either as package or file (**as required on the next steps below**). It can be done by right clicking on the blank SMP/JSplitter panel.
+
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
+
+**Set an unique name for the panel so popups can use it instead of panel UUIDs.**
+
+# Scripts files and dependencies
+## As package (recommended)
+Download the package zip file at the releases page, and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window. The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
+
+![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac)![image](https://github.com/user-attachments/assets/6634296c-f36d-41c8-839e-c3d8e6909fb3)
+
+Click on 'Import' and load the package zip file previously downloaded. Then select it at the list (as shown on the right window).
 
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
-# As script file (not recommended)
-**Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
+Close all these SMP/JSplitter windows and follow the instructions at the UI.
 
-Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’world_map.js’ into a SMP panel within foobar.
+## As script file (not recommended)
+Copy all files from the zip into a folder within foobar profile path. For ex: '[profile]\xxx-scripts\'. 
 
-* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
-* For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
-* For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts˙..’
+* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\xxx-scripts\...’
+* For portable installations >= 1.6: ’.\foobar2000\profile\xxx-scripts\...’
 
-## Note on upgraded portable installations
-If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it, where they should reside (instead of the root of foobar2000 installation
-path). If you don’t move all the configuration folders/files, then, on startup, default values will be used for things not found, probably ”losing” the theme or other customization. You may ”fix” it later moving the missing files which still reside in the root. May take some tries to do them all.
+If there is no such path, create the required folder and copy the files there. 
 
-* Some native folders and files which must be moved include: index-data, js_data, component-updates, configuration, crash_reports, user-components, foo_spider-monkey_panel, library, playlists, theme.fth, LargeFieldsConfig.txt, version.txt
-* Some extra folders from other components which must be moved include (non extensive list): autobackup, dvda_metabase, foo_httpcontrol data, foo_youtube, images, lastfm, python, sacd_metabase, vst-presets, yttm, minibar.db, playlist-tree-0.pts, playlist-tree-1.pts
+Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**world_map.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration). You will have to install any dependencies found within the '_resources' subfolder.
+
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
+
+## Dependencies
+**Additionally, some fonts are required on the system**. They can be installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
+- Font Awesome (v4.7.0 or greater): found at ’.\resources\fonts\Font Awesome 4.ttf’.
+- Arial Unicode MS: should already come with Windows, otherwise found at ’.\resources\fonts\Arial Unicode MS.ttf’.
+- Segoe UI: should already come with Windows, otherwise found at ’.\resources\fonts\Segoe UI.zip’.
+- Tahoma: should already come with Windows.
+
+If any font is missing, warnings will be shown with popups and instructions to fix it.
+
+In general -for all my scripts-, dependencies can be found within the '_resources' subfolder. This subfolder may be found within your downloaded files (for script file installations) and at the package folder (by clicking at ’Open folder’ on the ’Package Manager’ window) for packages:
+
+![layout_04](https://github.com/regorxxx/Playlist-Manager-SMP/assets/83307074/5d3ef079-c7e9-481c-b49f-8f8cf4e3c776)
 
 # Portable installations tip
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
 
+## Note on upgraded portable installations
+If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it (ask for support at the forum in this case).
+
 # Multiple panels
-Multiple panels are allowed without any special requisite. Note all panels will use by default the same country database (unless set to not do so). Usage: A panel may be set in Library mode (to show library statistics) and another one in Standard mode (to follow playback).
+Multiple panels are allowed without any special requisite. Note all panels will use by default the same cache (to speedup their processing). Some features may require every panel to have different names, it will be warned via popups.
 
 # Updating from older script versions
 There is nothing special to do but following the standard installation steps and overwriting all files as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
