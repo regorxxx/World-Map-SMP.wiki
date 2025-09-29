@@ -40,8 +40,8 @@ Close all these SMP/JSplitter windows and follow the instructions at the UI.
 ## As script file (not recommended)
 Copy all files from the zip into a folder within foobar profile path. For ex: '[profile]\xxx-scripts\'. 
 
-* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\xxx-scripts\...’
-* For portable installations >= 1.6: ’.\foobar2000\profile\xxx-scripts\...’
+* For standard installations: `C:\Users\yourUser\AppData\Roaming\foobar2000\xxx-scripts\...`
+* For portable installations >= 1.6: `.\foobar2000\profile\xxx-scripts\...`
 
 If there is no such path, create the required folder and copy the files there. 
 
@@ -50,7 +50,7 @@ Multiple scripts may share some files (specially helpers) so overwrite if asked 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 ## Dependencies
-**Additionally, some fonts are required on the system**: Font Awesome (v4.7.0 or greater), Arial Unicode MS, Segoe UI and Tahoma.
+**Additionally, some fonts are required on the system**: Font Awesome (v4.7.0+), Arial Unicode MS, Segoe UI and Tahoma.
 
 They can be found [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Fonts). Install them by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights).
 
