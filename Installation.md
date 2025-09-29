@@ -45,7 +45,7 @@ Copy all files from the zip into a folder within foobar profile path. For ex: '[
 
 If there is no such path, create the required folder and copy the files there. 
 
-Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**world_map.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration). You will have to install any dependencies found within the '_resources' subfolder.
+Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**world_map.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration).
 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
