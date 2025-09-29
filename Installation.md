@@ -6,7 +6,7 @@ First thing required is a component which will host the script files (in JS lang
 ## Spider Monkey Panel (SMP) / JSplitter installation
 **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
-For SMP, It's recommended to download this [mod version](https://github.com/regorxxx/foobar2000-assets/raw/main/Spider%20Monkey%20Panel/foo_spider_monkey_panel-v1.6.1-mod.fb2k-component) which includes some improvements (see [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Spider%20Monkey%20Panel)). This same version is available on every new release of my scripts (so there is no need to redownload or reinstall it, and you can totally ignore it if using JSplitter).
+For SMP and foobar v1.6+, It's recommended to download this [v1 mod](https://github.com/regorxxx/foobar2000-assets/raw/main/Spider%20Monkey%20Panel/foo_spider_monkey_panel-v1.6.1-mod.fb2k-component) which includes some improvements (see [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Spider%20Monkey%20Panel)). If you are on foobar2000 v2+ then use this [v2 mod](https://github.com/marc2k3/foo_spider_monkey_panel) instead.
 
 Add the component to your foofar2000 installation at the Preferences\Components section. Then click install and load the component file.
 
@@ -50,17 +50,11 @@ Multiple scripts may share some files (specially helpers) so overwrite if asked 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 ## Dependencies
-**Additionally, some fonts are required on the system**. They can be installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
-- Font Awesome (v4.7.0 or greater): found at ’.\resources\fonts\Font Awesome 4.ttf’.
-- Arial Unicode MS: should already come with Windows, otherwise found at ’.\resources\fonts\Arial Unicode MS.ttf’.
-- Segoe UI: should already come with Windows, otherwise found at ’.\resources\fonts\Segoe UI.zip’.
-- Tahoma: should already come with Windows.
+**Additionally, some fonts are required on the system**: Font Awesome (v4.7.0 or greater), Arial Unicode MS, Segoe UI and Tahoma.
+
+They can be found [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Fonts). Install them by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights).
 
 If any font is missing, warnings will be shown with popups and instructions to fix it.
-
-In general -for all my scripts-, dependencies can be found within the '_resources' subfolder. This subfolder may be found within your downloaded files (for script file installations) and at the package folder (by clicking at ’Open folder’ on the ’Package Manager’ window) for packages:
-
-![layout_04](https://github.com/regorxxx/Playlist-Manager-SMP/assets/83307074/5d3ef079-c7e9-481c-b49f-8f8cf4e3c776)
 
 # Portable installations tip
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
