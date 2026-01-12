@@ -3,6 +3,7 @@ First thing required is a component which will host the script files (in JS lang
 1. Download and install a compatible script [host component](./Installation#spider-monkey-panel-smp--jsplitter-installation).
 2. Add a script host panel to your [UI layout](./Installation#smp--jsplitter-ui-layout-and-panel-configuration).
 3. Download and install the script files (as [package](./Installation#as-package-recommended)). 
+
 ## Spider Monkey Panel (SMP) / JSplitter installation
 **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time. Different foobar2000 versions and architectures (x86 and x64) require different JS Host versions, check this [page for more info](./SMP-vs-JSplitter-notes).
 
